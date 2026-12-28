@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-27T17:00:01.299098+00:00",
+  "updated": "2026-12-28T20:53:30.506182+00:00",
   "source_status": "ok",
   "sources": [
     {
       "id": "walgreens",
       "url": "https://www.walgreens.com/promotion/offer-details",
       "status": "ok",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "count": 8
     },
     {
       "id": "photo",
       "url": "https://photo.walgreens.com/store/deals",
       "status": "ok",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "count": 7
     },
     {
       "id": "coupons_pr",
       "url": "https://www.walgreens.com/offers/offers.jsp?storeid=677",
       "status": "ok",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "count": 4
     },
     {
       "id": "weekly_pr",
       "url": "https://www.walgreens.com/offers/offers.jsp?view=weeklyad&store_code=677",
       "status": "ok",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "count": 215,
       "market": "PR",
       "reference_store": 677,
@@ -93,7 +93,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9a41cf84fc51ab170dfbab191c0ebfc40ea24d1e398889ab75f174577ed0e3d5"
     },
     {
@@ -140,7 +140,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e9bf1d7bee7846ca1aef0db6ded7e466ff36a3ae7931e9129defc1c4c9d5b1d0"
     },
     {
@@ -187,7 +187,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "daa31298c5b208ca6a5556dadf67830e290caa06ec919bf9150f969fb674b7ba"
     },
     {
@@ -233,7 +233,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d9fdfc522e3cf1ccbf8900aa174b89826121b490a94aab54a576951ff4670207"
     },
     {
@@ -281,7 +281,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "38e374091e183a17f6ff0cf4183ad70ff3c03ca2ccdbb2e123db281474b78a5d"
     },
     {
@@ -328,7 +328,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5943fb2a45f531a78b98366cda0622516e2c032dd8775e350a509e78a06c72cc"
     },
     {
@@ -374,7 +374,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e64dafce6625641141e99bd253e93c9cd5f897a39fef5f52cfefadca7fc2d5f8"
     },
     {
@@ -421,7 +421,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4b1f2448e9875caf55dc127fe6b9691d0dd7b00d31823f1a1d442151d4a9535c"
     },
     {
@@ -468,7 +468,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d73286f91ae44e90f78426ee7b073f8d3e2b9824bd56158861e113ef015fbfbc"
     },
     {
@@ -515,7 +515,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "eb0d8635473d372dafa29e8e9871f193c2a4693a038f6fa1d48cea7130608f76"
     },
     {
@@ -563,7 +563,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "df23817b08dfac07f2517db36cac1291ff3be5de3b6b0b131435a6fef4e31902"
     },
     {
@@ -610,7 +610,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b2862b1113d00fd24ec746b757247eebb68609ef0d13b64717681e3604cb4e3e"
     },
     {
@@ -657,7 +657,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4079b1d8d7bfcd18e106f7ca28b3e95a3142d9465bbec89bf17255a607d356f4"
     },
     {
@@ -704,7 +704,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d9cf7356c1342b1b49d9856dbe3db2a70d66d107595b16e9c1dde43c18c3b182"
     },
     {
@@ -751,7 +751,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d8a6a021c533a004af2ccd90bb052b508f6c98ec5a5605d4a21958b0573eb847"
     },
     {
@@ -800,9 +800,9 @@
       "verification_level": "official_source_only",
       "redemption_tested": false,
       "stock_status": "not_checked",
-      "reference_store": "9596",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "486f7f432f53dd45c96cdac83f7ed07ba9a628e2347fe75ef6f2a55348cd30a9"
+      "reference_store": "5362",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "99dd101ef5142034e766e7e48d96e671e4463941711ab929dc2b3c600f381827"
     },
     {
       "id": "coupon-ab3ef262-2071-4176-bc6f-794fbddf4476",
@@ -850,9 +850,9 @@
       "verification_level": "official_source_only",
       "redemption_tested": false,
       "stock_status": "not_checked",
-      "reference_store": "9596",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "758c06cd7dd305cd54773c5416afa6a1150e65664665b8dc51392e1a21c1432a"
+      "reference_store": "5362",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "2e68d590568a7d5ca78abfd28b0c355e189583a76d8044e848cd604102c6237e"
     },
     {
       "id": "coupon-bc7c918b-eb64-4c46-a8a7-cf6c5bc78d91",
@@ -900,9 +900,9 @@
       "verification_level": "official_source_only",
       "redemption_tested": false,
       "stock_status": "not_checked",
-      "reference_store": "9596",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "233eb02858e1fb47f88e99b86505585a1e2c2b55460a286d1884d564a38bab99"
+      "reference_store": "5362",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "c088dbd115aef9247582556f8bfecf408326e27de288d4a37997f811830a63c2"
     },
     {
       "id": "coupon-0c35740c-4a80-47e6-b465-6dc4d1ea32d1",
@@ -950,9 +950,9 @@
       "verification_level": "official_source_only",
       "redemption_tested": false,
       "stock_status": "not_checked",
-      "reference_store": "9596",
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "d471f98ea6db76de17368d34d0c658fd37d1b99bdc2b0bd7261f1a2d8daa642f"
+      "reference_store": "5362",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "98f1a7c6e465211f1d28d3757c4a539b9c0701ca7f787e6936420d419ade4c81"
     },
     {
       "id": "weekly-946775",
@@ -1009,7 +1009,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "55c58446250ed58300126ab03352b4faa38600063e4ebd61b97d5f5ac02ab8a7",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -1069,7 +1069,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9be63a84fd9aa79877acdc9b587a6cd4de82d958c5e4bc40a4af90c377219067",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -1129,7 +1129,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "50e16247fcfb79046520c5a95bb757e62d56f5738d85057cc56771ed12ce2b1a",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -1188,7 +1188,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5043c121d991495b1a6854af4288848de4910d6dedcb33a78d031c3a63f81f6e",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -1248,7 +1248,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "324777775ac6cb7c908c87af77710031c0c377e04209a3326bbcf5f41cd0ac4a",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -1309,7 +1309,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a2cb086168932f6e4da2afe97d7759629e19c94ab98ecac26da541e004fe39b0",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -1368,7 +1368,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d10d0f9fb963310eddb212eb50701fe8f5e2bc63a48d8a57db54a1cd8bcdc20b",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -1428,7 +1428,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "7cfe3c1b3c6797020f60bcd395efa248a454054ed7e5d6fed326d27d864ea380",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -1487,7 +1487,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8b8cf4e7557e59d72cc445eb5854d17c44094054cca9f4b7767f4447337f64c0",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -1548,7 +1548,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "87bbc52931abf6e69379971aafaa4a1c870e7290ffe111d9d43d22bb3a261798",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -1608,7 +1608,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "10e3275870a57b3d85299d0b9c0be2191dc4fbab5608ffea19d91c008ac1e910",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -1667,7 +1667,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f8477e63bcb564a3b3654fdaf15416411eb52c612cee2a1386266b196d0e8517",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -1726,7 +1726,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "1559009a6b8f7263e895d47b74d19fedb6c31f15dd838425ff5fd459082ba86a",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -1785,7 +1785,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "36567d86a381ce1f759725504676be237c30bc40fef749903f928b8eda15f17e",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -1844,7 +1844,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "99d8f4cdfbd230dd4b2cffb7aba15c34cbc78eb5b5e0de233805b5d5cdb4ec48",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -1903,7 +1903,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a0aff0ea34ca1a49e692321cd99ba20f620797349261eeb8351b07dbdbd05482",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -1962,7 +1962,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9a40b68092c222e07d94a1e3c6ffc7bcb57f63d4c0ca9953ecd46e7c5624bac5",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -2021,7 +2021,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "382faa3496fb5ed4c8d9e5353706bfed40dbc4abe839fe1cc7e0229a8bb5eb43",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -2081,7 +2081,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5d011887d413c81a4717f60fdb5e22e2c056bb874a6629262aa321072a7e047b",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -2141,7 +2141,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "491afd4d72f2043beb92040865593a19cbb6fe8ce568637eb408af7a5f4fbf09",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -2200,7 +2200,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "76e45631aa518a2ad0311e1ff1899ec108163851327613c1c4909f5730a541ed",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -2259,7 +2259,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "aad0a3899365259178158c546979d7efd74693cc25f13d9254ac3edb8055ec94",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -2322,7 +2322,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5619aa9b8c40e6caba9c6d31ffc7777e67e55c223d3f238ff1d22179a69c6a35",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677,
@@ -2382,7 +2382,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d2611faadf64de5264b448b3c5c4cbfcecb96f4b3129cc77b40bf7d2a7ddc968",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -2441,7 +2441,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "37cb64f5cb9e621253334dd5dd22d1aa31d8ac075a04f18e742f2e13086ef979",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -2500,7 +2500,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a7724d9381d5ca64e3f366dddc164a32fcfe882296b6effa451c40b9be264afb",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2560,7 +2560,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "dacfb8bcce8b01bff537cfa301ecbd212dcd0f4397dc3bd1d0de5407b9e5fbcf",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2619,7 +2619,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a8ef9ff17520ebe04d0dccbdfa8594735f6667b8044d00f87187146e819352b0",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2679,7 +2679,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "955ca8a70be0b45cc6e285fb523d24c87143496a4834f57a62c0f93a0e93ee83",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2738,7 +2738,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "cba37ebcc8446be10ef8b3ecb3f414696e4357843db725d177feaa7e86a2cdfc",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2797,7 +2797,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "83483837cb56887fc269328f645c0276f43f7500d88fd2813cf3a5d4dcffd179",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2856,7 +2856,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4908f1e40538913969eeffea92b70518c0cd40bf7659cc20d61b8976660e72a2",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2915,7 +2915,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "489310cc5c5fb9b8dd471f249a10a0768868f242ad93c06cd86ee68401b51a07",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -2976,7 +2976,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "010251b533e456c61ddda28cf8f437833372c2a4a455be310ba361550bd38d00",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -3037,7 +3037,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fcfca4cb4814dd2d2cb103b9756b6410cf5c99ca36ad915823a0200c4f0d8a2c",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -3098,7 +3098,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "41806072ffba127769e91ecade0e59bae2b9257d40dbd3f091d2ba8d6936280e",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -3159,7 +3159,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b0bfa14afc404b9a9a3c822d0ae2ca0d60e48b7f57dbd80e636934be79bb3954",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -3220,7 +3220,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f35793403ab9d0f83f426d4882c8b3e864df08f7a786d721b13d323d567a0ec6",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -3281,7 +3281,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "837f91a95499ab62ca08e523db10e4ee720b2bb6dd55c80cf316d1c6481d9b3a",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -3342,7 +3342,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b1f97df8fee4408de24a20080ceffdd175c0be8d16e396ccc01df1be1905639f",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -3402,7 +3402,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ca2e207f579ddcdad53647043c0390e2992821e58303a5fdfd5eba4840a877e5",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3462,7 +3462,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "66b9dd056df70873421d5a1692e84965e8c42963ae86e37b1d85d8a6a90724cd",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3522,7 +3522,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "41788d3c68a842998db9b2e9926dcad68673489752508dc677f31f3f56b9ab76",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3582,7 +3582,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "67dfde6371eb6b67e750361c4f00dde08dd5826c6fd2c47c515b40811317a080",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3645,7 +3645,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fe666fbe067f0a8c3fa9d1dbc4fb0dd2c38905cc878dbe3c87948d51c11c737f",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3705,7 +3705,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "3e7c58a494d715687459f0bc8157a2aa1df7b66b8f604218b78800cd81b61ab0",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3764,7 +3764,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bb8fb47242f528bfa81446052b943e055d28b2edb09a52e8b2146796a3593fc8",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3823,7 +3823,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c596702ba4d01cb8137ec6828c6d5204db0fd1c2f050ff66dc2d00fcfa3f1733",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3882,7 +3882,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "7509541e78def2316389a21bf9f87f0f72ba1accc91a47f6d0a04121708beb46",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -3941,7 +3941,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "2512cb38ac72fff654d4d86a15ff0d40f67790f698a66f4768d4d190a2cff1f2",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -4002,7 +4002,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "aaa9e8d1342a2e61a1dc3b60793e3f13cee15de7a9728a9e418c2cda36832986",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4062,7 +4062,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a10e4754ea5de0cb216347881679cf3c043e9666756fca4aee3918bf0b954fc3",
       "collection_id": "d85a8912-8f22-47d7-862a-b49a9e4f9b1c",
       "reference_store": 677
@@ -4123,7 +4123,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "1e8b00f020ab5669c0b6ac296e5eb71a06a468aded8359192dd9a402424e4747",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4184,7 +4184,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "1075f37f277758898db774ce9f85d6d736889ed117a83dbccf685e3cb7019b1c",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4245,7 +4245,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4c95b4d0547f076e4cff956f79fab32762054faba39f7d819f16dfb9704d6bc8",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4306,7 +4306,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fdf9858ad4587fd6bf693b6b02602ba6f61947c31c31528325bc863269a2cb9c",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4367,7 +4367,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "588bd20a9d1f760930d22bed726f92598376494e2eff1bf86214470333d34e05",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4427,7 +4427,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "61397acc2353ced9c36946205350cc89a97818c942d371f30c3ed4c1455ade9b",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4487,7 +4487,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "3e5f1d67bca91c4b1b836e9d2947a561bd46d832469b0ee8b608fd4e9bbb8ef0",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4548,7 +4548,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "37cba72306f1caf01bafc3bfb2a1e669bd2ae5f08cb7e0b568e818907613cc79",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4607,7 +4607,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "106036ac92c28ccb08fb851edd61c352631d57d997b64c63df4bd55bd300f2b4",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4666,7 +4666,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ce9fd1d6701253197131660fcfbd6c332cac3aa44febd04107547a0b3a423abe",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4727,7 +4727,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "da41844f6080207ba45310eb0736aa0ecc72a8929641300d8a4bbfa39ddf1bcc",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4788,7 +4788,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "24b24279e5c1d079b5c9c0494365ef9d5751cd4f084335c7d8851f897c6f4da5",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4847,7 +4847,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "7d0f2b622683c006aa4a75e21a040e427d823e3edd67a8075fa386fe9547d345",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4906,7 +4906,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "cc414f2c38ac6c3ed362631d29fa4f5a59a62384315fcc139cadacd928c98bf1",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -4967,7 +4967,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ebfb78f227b572aa91db13516d5e0c155b7765b25fa7e411ba83bea87467d829",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5027,7 +5027,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8129332832c753d1864cfd57eacdca52898403648d9c1d0ad30f3a9a03891093",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5086,7 +5086,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "04ef348255a56318bb2c336a45e02d2bc44194c627bb1db4eddcf69c64af5f70",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5145,7 +5145,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "55190a2e6f0ae4dd4b6c6ba6b0127db81ca24b5b03c43e5d490f59896201db54",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5206,7 +5206,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "17a8d867d0d3bbd4dd45a69bce9cdc006ae278e77ac62dd2e8c49fa1d74da6bd",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5267,7 +5267,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ff292cf9bbac81c02442c20de0103d15bf1aa47c3a6f2aa275e49b731e2eac4b",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5326,7 +5326,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e0717a1c243d824629bcdc739911a1a5c03e7a99f473c8adbd028a5c2cdbacc8",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5385,7 +5385,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "91b33c22d1b5bb0fe755b77e0796e82431d8e77572cb4a14dfdc7005cc3909f8",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5444,7 +5444,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "42976aa3dcf8e93bea0e2df9487e7ab53af0e1e956717936174049ddb60305a9",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5504,7 +5504,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f822d64d805336ad1f9041a6621711428252c7d4c47f1b6899375ebe25e93b3d",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5565,7 +5565,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "26c0979168ca86b451ddcd3037d92b08153463f9a4dadc6a3b62da2614c6f046",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5624,7 +5624,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "11d5d4de59278ad5af26392ab5d28283063fbcbdf5a740c37e51b050de9f95ee",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5685,7 +5685,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4a1dc0c0e7272ab2f95242d818665e9a3b115908acfc0ba2b829d9212ef6ca21",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5745,7 +5745,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6eb67038fcab4e3ef9c7d46d47f6afec7c9707fd0345206931ede21b3593910c",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5806,7 +5806,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "72cfd2137dc4efb946698f7723d847e36c84bbd88bec8c029f4af042964ff472",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5866,7 +5866,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e094d3c4b09ce0ddb191d4e1dea13de12dcf8b69e2ba39b1b07fb27b268be469",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5927,7 +5927,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e5b346649d7cc3ecb6073f4a040aceb0c418c67439fae1ca952a29753ce6530e",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -5988,7 +5988,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bd6e0eb4f445bda52500e2777fc655e28e79d667f26d85dadb86647151b44199",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -6047,7 +6047,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6b96c057d4227611917cfcdae4d1bacf0bae1ee7ddc085123ca3f3261c64e92c",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -6107,7 +6107,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "32d6dc08885cbd0892cb2722bb91a6b145083090b7eeabdf886ba44d076e9c12",
       "collection_id": "0326ae77-a252-4dbf-be6a-d5cd02054058",
       "reference_store": 677
@@ -6168,7 +6168,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4e31f2ff5ef5c3d8c075c4339684ee4244c91499eb51b2bcf1611dd7757679dd",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6227,7 +6227,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d1c256d8b0139b1a074bc85a91e8626f33c324e8bdab07804a9ff9269bcaa83f",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6286,7 +6286,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6165c55a8e3a87dccc17a443c1a3fb6f7d27ddd5a34c149620a08db4aca58964",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6345,7 +6345,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fe5cdcfc2b1f3b721d8acba1923567511af70c0987b01b6fe6b44f557aad8a6c",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6404,7 +6404,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "100d4535c7ad20ceea1759b05ca0b5cd311bdcebdc508985a3b40c3cbd47b300",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6463,7 +6463,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "cd42beb9b9a7d8ae64e0582611aa32315d711415ce8274654905b710ccfa4e6b",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6522,7 +6522,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e3191f64b7b3a1d871d6c2abdb63b0cb2c80e08fcb8289243a3179aeb26f3434",
       "collection_id": "d5a7247f-c61b-4884-8c5d-9f0ce0aff32f",
       "reference_store": 677
@@ -6583,7 +6583,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "896f29eb06b2fa3aeaf810e7e63c8bb1f9c7b3741733f7a8e2e1fc917971fbe8",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6644,7 +6644,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "25c4197ac596e41de39dbb53915dce3852cd37944cccabd0eaba17f1b0dd3c10",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6705,7 +6705,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5f623ae853b015cef63151487d03eee473d67ad5d1f6fd6937ebb6e5ff9a27c9",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6765,7 +6765,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b5d9f7f7f25f987c208af242f282106e40f21b80b09c0ba2ccc4d5fc1230b7d8",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6824,7 +6824,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "440018b1308f1c6a12a3894fdf390e9368fdd05c317b21ad0f3a211eefa74ea1",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6884,7 +6884,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d1e245466aad24716e7db02e91ed8c609f29e72dfa562958fddee621250bd171",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -6945,7 +6945,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bde943507c558d3e843b1ec8dbcbc24482ffa5b2e3f78dcd9d3b9f4e1f62ce3b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7004,7 +7004,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "eaa843df5df18ed2313b678b92e48e4096a95eb5d2e201acebd57600bc05c83b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7065,7 +7065,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "722ee688b167399e276b5201714fa420ffcc27d9a7acef6a0ce88b93c0a2c358",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7125,7 +7125,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ace449fc63bc63d08c73fd3824ab904b81d12fed152b1de3398a9c9ddf3a18d8",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7185,7 +7185,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4a3152779c7bccdf9f87abeb7863ed64543a65115bf9e1771c138ec6a0151bcd",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7244,7 +7244,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "eb54206562e0d239c0927ab1b5874b1b9e22f57598a222974f003719b2f0ad22",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7274,7 +7274,7 @@
       "starts_at": "2026-12-27T04:00:00+00:00",
       "source_id": "weekly_pr",
       "source": "https://www.walgreens.com/offers/offers.jsp/weeklyad?7pk=A-Q136-A-02-0000-0013-0022",
-      "image": "https://wag-images-prod.przone.net/83a8f217-a180-4f34-acc0-51709f2ff862/M_732763_270357_182464.png?v=76890",
+      "image": "https://wag-images-prod.przone.net/83a8f217-a180-4f34-acc0-51709f2ff862/M_732763_270357_182464.png?v=87642",
       "image_kind": "merchant_product",
       "conditions": [
         "Oferta del shopper oficial de Puerto Rico; artículos y variedades elegibles, mientras duren las existencias.",
@@ -7305,8 +7305,8 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "a6fa533413000ada5717ce94941f5bb72c43ae1ab7a9914998390f6e318583cc",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "5df212b28080c1e37ce5a51a11f399b81314b65a19af714068e05c881e70f749",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
     },
@@ -7366,7 +7366,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "570730d2e88f5af089a1e6aa2c4ac9a02a55a374d48113eba37dfea9b6d72562",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7427,8 +7427,8 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
-      "evidence_hash": "19aeda4eb2f8395d061e5090617559a84347a780b8ac9e7fb624d763cc7a3d77",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "evidence_hash": "c1d2a0c8dd3cd4f78d2d9421b7ce540cfbc31d008992e2d4fa845fb86120eef8",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
     },
@@ -7488,7 +7488,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "65648033a4edd6aa9b951ef0787b94e6fa5cca1e22aa36b668d6f5e7fa887cf9",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7547,7 +7547,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d0e95d93bad2b82019fed0d33d865d3a1d0d0e5960e01ba977535d589d47b063",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7606,7 +7606,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8e925f77a43bc3a11c68a87f40d2a33c5455351f59e76bcbf70e5b3700d56524",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7665,7 +7665,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c1e5297f89399483e4a778b3e6bdc5fa0a6f9671935b3d75a794f4096810f9d3",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7724,7 +7724,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "787645803bac4caa0c6745fc013a64a95af2854d185566d08806b8c08e1a08c3",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7783,7 +7783,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "38b738761ee9c70ff3baeceb8cbf931dcdf735c3660e50a5c9f0688fb7bbef97",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7842,7 +7842,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9cc7add24894e73d46db18929b89b4f852e7eb1cfc4ad87379d10aa29fa3b2c1",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7903,7 +7903,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f237db106dc68991951bd0daaf2b0b6e0f5d00151aeeffe84b49e5cf30c7e029",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -7962,7 +7962,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6dc8d8ad563b7aa50158d1c2b74604de1baf7db2bcaf47802bd3b44da202b32d",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8021,7 +8021,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e4fdc9cd34739eb7c8c7164f1e829fafcf4473c9ec5cb113874551d4609ce3e3",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8082,7 +8082,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b4af0df82078ba436b065b959a870afc97bb2e4a10d6b335813b67d044b77200",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8141,7 +8141,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b8ce552679980749ba84184531528d6e8947385959a9b47d04454c0532f69c7b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8200,7 +8200,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4b9a07be8ba3f0ab4d796d1acbf640bd28fc3d3730105bf742a490cef4ebe96a",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8261,7 +8261,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "07d68be19b247a2f79e5f068c966e377330aa2d02d0d0f8aa33d72f8b22b975a",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8321,7 +8321,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c0ccc3c8ab6fb044e1673c7c9f544fa8ac724dc6dc7089badbd291dade6bdb56",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8380,7 +8380,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8e8b82e36936053292dbd4a22555b9c22b8c33a6a1d5ea75b38bb82bf28f97b5",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8440,7 +8440,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "1d4f0e49570f199a810f7e0e3f4ec5cacf4d3d868847b350e9eafce09f5b38a2",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8499,7 +8499,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "3dd72003a569bedf02f785348992196125665bad239ab177ed6352c1c9680d5e",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8558,7 +8558,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "52bb090dc10897c03143470b034e505a8969ee7c07636ec52632636304d9c36f",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8617,7 +8617,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5a551eac80af0505decc8694a1d5ae019ed41d2245f3da18c6ac6e6e3c914e7b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8676,7 +8676,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "30224a1becebb3a12e8b51044e13557ec916b07e4dbbe934028a06d340e9062b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8735,7 +8735,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "79f8537ce545221b26dcd6f4f55dab4509cdd971a3de88cf7638b6487d282387",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8795,7 +8795,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9955089e9fa3cc06d71cfbd35fa12ca012d767a8db93381ff6da5e7e3101c011",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8855,7 +8855,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "637def87ec66854c03ec8bfad10f12be57ecdf35a743fef63b16e3bb8e60603b",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -8918,7 +8918,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fd74c70dbbc315832c8519d3d2e1193fb93e257dd97b61e85265f962e5346e57",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677,
@@ -8982,7 +8982,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "780df7aa08a24a6672f330f9220ed21264a2ce69dcfa6f73895426739e3aeded",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -9045,7 +9045,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fd04ddc0ab894522af38205bdb2f68d031843743c6cec77d96686eaece6c5f90",
       "collection_id": "5e789be5-b842-4ad1-8262-fc63ae606547",
       "reference_store": 677
@@ -9104,7 +9104,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "76f02e8cc51afefd512cad2ea9ccf10c2d8a228eec3be22f213e2bd211e1e2ad",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9163,7 +9163,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "df56e0367b60fd1e1471729f927097f023cceb92b3e6d24e4d61fac9c3ce3c04",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9223,7 +9223,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9afed77577b74ab5f5b8a2155920502c9e8b9295d6ac09acf853b589c4b5852d",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9282,7 +9282,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "cf1707c6f738770b4be6326fc0f48e80a5267e260e76edf4bf7d50a72396bbe2",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9342,7 +9342,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bda70c4b1982b69496671e3b0751aa6beae962e64ffcb53cc5e8edca5f0ea921",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9403,7 +9403,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8edbbbb0d0cbcd9756915a3961976cdbc68e87020d924d1ff5288546d77b365d",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9463,7 +9463,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5f430cdce85997cf8f89c0546f954dde533aebbc286cb873b1e90236e29dc02e",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9523,7 +9523,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a7e95df6c78f718928482afbc47f26f79e884603f3b3180b755da62b4eea8e80",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9583,7 +9583,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "965a9f00b47a7847a619438a4bc8b7fccb7de0ccf883bf942935dd8c2efafb7d",
       "collection_id": "9cb13938-2b17-44b1-8328-7ce6da9c424d",
       "reference_store": 677
@@ -9642,7 +9642,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "647f065447129451cb69fdf67cea38f60174b3c7af85970f5df8579bc7637d03",
       "collection_id": "14ef4473-b9af-4ba9-9eb1-999456b5510e",
       "reference_store": 677
@@ -9702,7 +9702,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "1398d2e81dcd494effa12e65033b380ec16a6ec9e00586f27960ae3f8e5dec35",
       "collection_id": "14ef4473-b9af-4ba9-9eb1-999456b5510e",
       "reference_store": 677
@@ -9762,7 +9762,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "0bfe58bfb6892a0d53626a48983927360ace8e05d988e992d5fc6c4aca4fc6a7",
       "collection_id": "14ef4473-b9af-4ba9-9eb1-999456b5510e",
       "reference_store": 677
@@ -9823,7 +9823,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b18c7b30508dee519bd420c08e15f28264170fc5af2e82565f8cc00772b68e92",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -9882,7 +9882,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6abc80bd458d7bb330a3c01f10faa8b74b3723e7d3a97dfe3918015d57fc44e8",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -9941,7 +9941,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d3851f9844981cc0dfd7c4ebc87ec6d98c380d9d6daa4a463701b796b5de66a9",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10000,7 +10000,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "2ce9649750c11f77f420b83a0618cbb945b71830a5c0c8aea5226f1649cb19ac",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10061,7 +10061,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "31e9c2dfdf7c84bf467f57aeaabbe0de4ac7eafeafb636d03be44c5ed6d1793b",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10122,7 +10122,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f6a5da73b83ca2810d247b8c97178b09323da6a47851e7747d2ea5d821dadf29",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10183,7 +10183,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b29130a2b2ace2596341fae150e5bf66f1e647f54398767244d1d868f48c99e7",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10242,7 +10242,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a855bfd1bc7ffa3bb4b1aea4fe99e3ff9551b8f745bd9fe2b998491cfa2e56cc",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10301,7 +10301,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "77a2d2ea88585713e767f989f6bbab7e336e343a6668112af2a3c2ad8c0b1e5d",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10360,7 +10360,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e9b37d2fae8b8d3b3c186be316c5cbf937807e458504956b80dd4b44f4cb510b",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10419,7 +10419,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bff50644e6fa5f744df6722529753304c27faa3de65c88ab4c26b312576714cf",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10478,7 +10478,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "01a631fae4705382afb27d6cd4a699ab3cdf6f4294b10b8fba47b98cd716a13e",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10537,7 +10537,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "0d10dabf2707a48f35f4bebc378dbf9886f63094d0db2929428b52cc3b31f726",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10596,7 +10596,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d0b495b6d6ba629dff4782437ba7452c14297a9c523ecb60ded840895b9efcfb",
       "collection_id": "fb3829d1-4c57-45ce-9b79-910afb3f12aa",
       "reference_store": 677
@@ -10655,7 +10655,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "087b47f0a81425ff8c24425f54cbe2127339dfc4e93e446da3b70200cfde8ecf",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -10715,7 +10715,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ed6f306cacae5a23a55b4ba6a6eabb9f2f4173959c20712edd24e44646bbc692",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -10775,7 +10775,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fcfcad43ab0a139a264855557a1690a002b4cc1c5172bb5cde0e13dd443d7b4e",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -10834,7 +10834,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "52cffc2ad97db105f71cef1e6d1023a16a77498e8c7eba5437b927e260242305",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -10893,7 +10893,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "914252e83dfb4964d5bb7405a167b992382d7a9b0449fcb34e22df7a7769c1f0",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -10952,7 +10952,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "82878e3b6a8a247f406b92bf6c223e8a48e7c8697dba8d974f061fab1e64d281",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11011,7 +11011,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "029d78e32599fdc5122c60b50a90632b4acde9c4adf0a9ed7e5433f52d5563b1",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11070,7 +11070,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "66c1bc650d6853b1c64b9116fbc3f257688fb84c2e3bf862078b020f48ee00d8",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11130,7 +11130,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "222c4e234c103c9846426610e03832340bf09f8172bd5e6370bcdaaaee843862",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11190,7 +11190,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "3aa83adb36f2741b2e9a01b1afba3354e1ee2641a65e6ebf5ac2d8e918d090cb",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11249,7 +11249,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "2ee314057defded0eaac99be65109950a4d701c2da31663a28d856ea5b11f10c",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11308,7 +11308,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "283e42625c40b6b2150911af5e212a18c07e6276209ed4050394051b3bf5da09",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11367,7 +11367,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4287448cd8de2e86c1d60e1d542249283e1fe77abc4a8d73643cf69e502d6cc8",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11426,7 +11426,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a7f60932de6ca76e11fb68b123b6e3f756fa68834235b1c0816a80124231ef3a",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11485,7 +11485,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "056a6e7f10aebc87134075ba93bd6a2f6cd748af796c864c8e20d27963e73d27",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11544,7 +11544,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "e32206ed7634fe989c5557509bca4ccefaddbd2bf53d6ed1af3557dc029f4fd3",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11604,7 +11604,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8b870ee02111a0f8eb08635d51f5ccd38e5044f69b088ec076e6c3d269e16f22",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11663,7 +11663,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "bcd15271565c597dc2d37e2d12bc4d4bf358c2e650975322d3d4524bb59aad2c",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11722,7 +11722,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "9fd179a9d109168278bbafc122b0477a6b3693bb9ba4b5d2c4b087c6791aacc8",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11781,7 +11781,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "138bb3f181fbc4779710e1e9622861056bf21a961462539a99b382bcc9718f4e",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11840,7 +11840,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4960818d6d685ce4ae5f51b7ea474bd819a7a30996cbd8563d085b10b2808997",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11899,7 +11899,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "82c31f09ffae1e4ba6df6f413c3e0af496e13708b54a08686b350a52e24d1a8d",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -11958,7 +11958,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "8ec40da0e78ae8e4876bf186a84326c9205f17f361b8468c11a4420eaaaf4e64",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12017,7 +12017,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6ef5d8bd2fd0d21aab726a298e2e962b32df07e47f568812d9b89da55d13cdc1",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12076,7 +12076,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "49e3b27938ba67fd15bc3903a9411d6113b628796e94787c61c9a383ee1ebb59",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12135,7 +12135,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "b84ddb2c7c9a17df090b674fb5e6ca5a6278906219be45135b8f6cc1fb34bef5",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12194,7 +12194,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "6c185e0cf9c7464053688a161d344bc62a3c500839f8a25030f2dbb57db758e8",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12253,7 +12253,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "871c848c3ad8a5811df79d044ca0364b9822e93d6f8ba2864ac9358f633045dc",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12312,7 +12312,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "304da7fa15a061b4898644bb77b9d2799dddf3cb574511983cc6ebb4726e45d3",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12371,7 +12371,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ab9848ecc664499270460c94d3502493dac075639437a9a44feaac5da57bc01e",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12430,7 +12430,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "54ebfcb16c8a4c352c62b7bf9a58eda310cebbae6359cf51d56335cd10f186de",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12489,7 +12489,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "184d9c2539b6485149b3b137cb1c9ade1f58fcfab3249654b45ddc1391c2f61a",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12548,7 +12548,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "08440c0cd87c1ac924323ca6e31c656f74409cd4a32477a22bbe6eadf71773c5",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12607,7 +12607,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "84c116f77725e3a537d6506c8e8c368419c6f9340b1fc9d171f6ff741ad64e22",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12666,7 +12666,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "76bf59cb726965bde47bc6e92a73c7e61868d49ef417d20f87daa428d3260d66",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12726,7 +12726,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "888e449c6e5a146b2d46e63661a1a53be59ba0ddeddaa2866442e3141081030e",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12786,7 +12786,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "d30275b08de91361b9e2a5baecf5c69f44818c5a280972b83cbcc63f9966829f",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12846,7 +12846,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c57e58fcf06f1f869013203580c353e259e106121a1756cebdc6700580a3cc85",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12906,7 +12906,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c7a08200b0eb47c251d8c8b475aa3943bac6cb8117dd7c8a0cc9b8b009d99372",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -12966,7 +12966,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "c48861db3c4d679ccb2f338e5ca00d4e1b3677b37099ab6d99f29683f6a99b0c",
       "collection_id": "6a1f889c-37f2-4075-88a7-d15e0d98e9d2",
       "reference_store": 677
@@ -13025,7 +13025,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "95ee0144984e6e17d42109cff22a9599494026bb670c11932f53d534a0f4b014",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13084,7 +13084,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "41090dbbfbb14151cc04079ff09cf3ad848dbfa8efcae78e420b3a2fcf14bd38",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13143,7 +13143,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "0e622308f5536aee09e55cc507312cc7cd2f9fcaeb752ab80fdeb323353391ff",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13202,7 +13202,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "64a8f4340a100d459a9eef8a04a5cd50396a5743b78a0aaf0a7de08cdd5ec750",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13262,7 +13262,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ece3888276fdbe7d61912c39554080dc1bbb3c4ee395db90913ff4e5c0e41381",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13321,7 +13321,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "585e57c60c1e131d0196b670f8f3285013ab6642cc93cfff97e045d19f355c49",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13381,7 +13381,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "5c2ec1ad40586e85c7557b92d3f135ee51d414ff4594cd57e49156aefe4541b1",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13441,7 +13441,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "143b216a4026004d48e8f1e5ca29daf6687f74b71e0e249cb3d763dcca3c3993",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13500,7 +13500,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "4eab314d48ccd13c84aa3a52f641533167c599648804b3454105b263be5decc8",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13559,7 +13559,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "ca11337454f430ca128aba8c5316b5be5ecebb6492f6b919defccdf7a3953d9a",
       "collection_id": "ccf47c4e-d00b-4d1a-a657-bf6799011d9a",
       "reference_store": 677
@@ -13619,7 +13619,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "a326a7f9329d0067e62a601b68c21d77fccad4127dbe66e56e81b02844cae0f2",
       "collection_id": "faeab98a-85d1-414c-b442-514721c7f1e5",
       "reference_store": 677
@@ -13679,7 +13679,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "75d3ae36ee52bd35fec9a2a6f7a5a1000544acf634ed76436b497c6a858decb2",
       "collection_id": "faeab98a-85d1-414c-b442-514721c7f1e5",
       "reference_store": 677
@@ -13739,7 +13739,7 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "f6292c999cde02e8bee00288327c82eea40b90ce5a34acb974ee2886c10457e4",
       "collection_id": "faeab98a-85d1-414c-b442-514721c7f1e5",
       "reference_store": 677
@@ -13798,15 +13798,15 @@
         "16409",
         "21201"
       ],
-      "checked_at": "2026-12-27T17:00:01.299098+00:00",
+      "checked_at": "2026-12-28T20:53:30.506182+00:00",
       "evidence_hash": "fdc4e8fd1b0af4de37bad7872de2f4a62e734558bfd1d49f47760db1b9401b1d",
       "collection_id": "24f53e4b-caea-439c-a196-6c74315fadb2",
       "reference_store": 677
     }
   ],
   "changes": {
-    "added": 228,
-    "removed": 264
+    "added": 0,
+    "removed": 0
   },
   "verification_note": "Verificación documental; sin compras de prueba ni consulta de inventario."
 }
