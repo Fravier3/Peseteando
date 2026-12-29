@@ -1,41 +1,34 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-28T20:53:30.506182+00:00",
-  "source_status": "ok",
+  "updated": "2026-12-29T18:08:25.744922+00:00",
+  "source_status": "partial_error",
   "sources": [
     {
       "id": "walgreens",
       "url": "https://www.walgreens.com/promotion/offer-details",
       "status": "ok",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "count": 8
     },
     {
       "id": "photo",
       "url": "https://photo.walgreens.com/store/deals",
       "status": "ok",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "count": 7
     },
     {
       "id": "coupons_pr",
       "url": "https://www.walgreens.com/offers/offers.jsp?storeid=677",
       "status": "ok",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "count": 4
     },
     {
       "id": "weekly_pr",
       "url": "https://www.walgreens.com/offers/offers.jsp?view=weeklyad&store_code=677",
-      "status": "ok",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
-      "count": 215,
-      "market": "PR",
-      "reference_store": 677,
-      "period_start": "2026-12-27",
-      "period_end": "2027-01-02",
-      "catalog_id": "f5528afe-dc77-4197-9b44-292e737ee496",
-      "collections": 15
+      "status": "error",
+      "count": 215
     }
   ],
   "policy_checks": {
@@ -93,7 +86,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "9a41cf84fc51ab170dfbab191c0ebfc40ea24d1e398889ab75f174577ed0e3d5"
     },
     {
@@ -140,7 +133,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "e9bf1d7bee7846ca1aef0db6ded7e466ff36a3ae7931e9129defc1c4c9d5b1d0"
     },
     {
@@ -187,7 +180,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "daa31298c5b208ca6a5556dadf67830e290caa06ec919bf9150f969fb674b7ba"
     },
     {
@@ -233,7 +226,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "d9fdfc522e3cf1ccbf8900aa174b89826121b490a94aab54a576951ff4670207"
     },
     {
@@ -281,7 +274,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "38e374091e183a17f6ff0cf4183ad70ff3c03ca2ccdbb2e123db281474b78a5d"
     },
     {
@@ -328,7 +321,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "5943fb2a45f531a78b98366cda0622516e2c032dd8775e350a509e78a06c72cc"
     },
     {
@@ -374,7 +367,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "e64dafce6625641141e99bd253e93c9cd5f897a39fef5f52cfefadca7fc2d5f8"
     },
     {
@@ -421,7 +414,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "4b1f2448e9875caf55dc127fe6b9691d0dd7b00d31823f1a1d442151d4a9535c"
     },
     {
@@ -468,7 +461,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "d73286f91ae44e90f78426ee7b073f8d3e2b9824bd56158861e113ef015fbfbc"
     },
     {
@@ -515,7 +508,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "eb0d8635473d372dafa29e8e9871f193c2a4693a038f6fa1d48cea7130608f76"
     },
     {
@@ -563,7 +556,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "df23817b08dfac07f2517db36cac1291ff3be5de3b6b0b131435a6fef4e31902"
     },
     {
@@ -610,7 +603,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "b2862b1113d00fd24ec746b757247eebb68609ef0d13b64717681e3604cb4e3e"
     },
     {
@@ -657,7 +650,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "4079b1d8d7bfcd18e106f7ca28b3e95a3142d9465bbec89bf17255a607d356f4"
     },
     {
@@ -704,7 +697,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "d9cf7356c1342b1b49d9856dbe3db2a70d66d107595b16e9c1dde43c18c3b182"
     },
     {
@@ -751,7 +744,7 @@
       "pr_status": "unverified",
       "pr_label": "Sin verificar en PR",
       "pr_note": "La fuente no excluye expresamente a Puerto Rico. Su aceptación para tu tienda o dirección de PR aún no se ha comprobado en el carrito.",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
       "evidence_hash": "d8a6a021c533a004af2ccd90bb052b508f6c98ec5a5605d4a21958b0573eb847"
     },
     {
@@ -801,8 +794,8 @@
       "redemption_tested": false,
       "stock_status": "not_checked",
       "reference_store": "5362",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
-      "evidence_hash": "99dd101ef5142034e766e7e48d96e671e4463941711ab929dc2b3c600f381827"
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
+      "evidence_hash": "1f579fceb158b2d4e0b4e01dc7fe524ecb1aa35772fb9ec2f25876107373058f"
     },
     {
       "id": "coupon-ab3ef262-2071-4176-bc6f-794fbddf4476",
@@ -851,8 +844,8 @@
       "redemption_tested": false,
       "stock_status": "not_checked",
       "reference_store": "5362",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
-      "evidence_hash": "2e68d590568a7d5ca78abfd28b0c355e189583a76d8044e848cd604102c6237e"
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
+      "evidence_hash": "84b37a16ce83112c1487328a819ae6fe6460330250b75d27f786df0cc56f919a"
     },
     {
       "id": "coupon-bc7c918b-eb64-4c46-a8a7-cf6c5bc78d91",
@@ -901,8 +894,8 @@
       "redemption_tested": false,
       "stock_status": "not_checked",
       "reference_store": "5362",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
-      "evidence_hash": "c088dbd115aef9247582556f8bfecf408326e27de288d4a37997f811830a63c2"
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
+      "evidence_hash": "f2d101458c4fb87602a38e7d4361a133b32c3ff3aba33205e9e1e1fa28aca428"
     },
     {
       "id": "coupon-0c35740c-4a80-47e6-b465-6dc4d1ea32d1",
@@ -951,8 +944,8 @@
       "redemption_tested": false,
       "stock_status": "not_checked",
       "reference_store": "5362",
-      "checked_at": "2026-12-28T20:53:30.506182+00:00",
-      "evidence_hash": "98f1a7c6e465211f1d28d3757c4a539b9c0701ca7f787e6936420d419ade4c81"
+      "checked_at": "2026-12-29T18:08:25.744922+00:00",
+      "evidence_hash": "a5ab93e209bdf233df25f283edfc74a59071c0e1db053c58e3e3502929b61cfd"
     },
     {
       "id": "weekly-946775",
